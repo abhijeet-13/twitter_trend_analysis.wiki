@@ -15,4 +15,10 @@ The project is divided into three package modules:
 
 3. `analyze`: This package module is responsible for analyzing the expected trends based on what the influencers discuss on the online community. The module `TweetListener` takes in a list of influencers detected in the last step using the Twitter Streaming APIs and streams the content of those tweets in real-time to a remote _**Kafka**_ cluster. The module `TopicAnalyzer` is responsible for using _**Spark MLlib**_ performing LDA, for a cluster size of _K = 3_, and sending the topics back to the Kafka cluster under different topics. These topics may then be redirected to _**Kibana**_ using _**ElasticSearch LogStash**_ for visualization.
 
-Presented below is a Kibana snapshot describing how the three topics currently trending could be: ****Legal****, ****Politics****, and, ****Health****, as evident from the pie-chart of the top topics for a chosen period.
+Presented below is a Kibana snapshot describing how the three topics currently trending could be: ****Legal****, ****Politics****, and, ****Health****, as evident from the pie-chart of the top topics for a chosen period:
+
+![Topic 1: Legal](https://github.com/abhijeet-13/twitter_trend_analysis/blob/master/results/topic1.png?raw=true)
+
+![Topic 2: Politics](https://github.com/abhijeet-13/twitter_trend_analysis/blob/master/results/topic2.png?raw=true)
+
+![Topic 3: Health](https://github.com/abhijeet-13/twitter_trend_analysis/blob/master/results/topic3.png?raw=true)
